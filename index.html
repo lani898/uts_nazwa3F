@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Header DIPINDAH KE DALAM CONTAINER -->
+    <header class="main-header">
+      <h1 class="dashboard-title">Royal Dashboard</h1>
+      <input class="search-input" type="text" placeholder="Cari Kelas, Dokumen, Aktifitas dll...">
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <nav>
+        <ul>
+          <li class="active" onclick="showSection('home')">Home</li>
+          <li onclick="showSection('mahasiswa')">Mahasiswa</li>
+          <li onclick="showSection('kelas')">Kelas</li>
+          <li onclick="showSection('aktifitas')">Aktifitas</li>
+          <li onclick="showSection('statistik')">Statistik</li>
+          <li onclick="showSection('dokumen')">Dokumen</li>
+          <li onclick="showSection('settings')">Settings</li>
+          <li class="signout">Sign Out</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Konten -->
+    <main class="main-content" id="mainContent">
+      <!-- Sections dari JS -->
+    </main>
+
+  </div>
+
+  <script src="java.js"></script>
+</body>
+</html>
